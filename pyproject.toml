@@ -1,6 +1,6 @@
 [project]
 name = "hobby-tracker-api"
-version = "0.1.3"
+version = "0.1.4"
 description = "Python Web API of the Hobby Tracker Application"
 authors = [
     {name = "Grigoriy Re:Re:Re",email = "griy_rerere.contact@icloud.com"}
